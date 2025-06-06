@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daniel-drilling.co.il/sitemap.xml
+
+# Allow crawling of all CSS and JS files
+Allow: /*.css$
+Allow: /*.js$
+
+# Block access to sensitive files (if any)
+Disallow: /admin/
+Disallow: /*.log$
+Disallow: /backup/

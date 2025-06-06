@@ -1,0 +1,571 @@
+/* WOW Effects - Advanced Animations & 3D Effects */
+
+/* 3D Card Effects */
+.card-3d {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+}
+
+.card-3d-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transform-style: preserve-3d;
+}
+
+.card-3d:hover .card-3d-inner {
+    transform: rotateY(5deg) rotateX(5deg) translateZ(20px);
+}
+
+/* Parallax Scrolling Effect */
+.parallax-container {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1px;
+}
+
+.parallax-layer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.parallax-back {
+    transform: translateZ(-1px) scale(2);
+}
+
+.parallax-base {
+    transform: translateZ(0);
+}
+
+/* Advanced Hero Animations */
+.hero-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    border-radius: 50%;
+    animation: float-particles 20s infinite linear;
+    opacity: 0.6;
+}
+
+@keyframes float-particles {
+    0% {
+        transform: translateY(100vh) translateX(0px) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100vh) translateX(100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Morphing Shape Background */
+.morphing-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.morphing-shape {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(52, 152, 219, 0.1), rgba(41, 128, 185, 0.2));
+    animation: morph 15s ease-in-out infinite;
+}
+
+.morphing-shape:nth-child(1) {
+    top: 20%;
+    left: 20%;
+    width: 300px;
+    height: 300px;
+    animation-delay: 0s;
+}
+
+.morphing-shape:nth-child(2) {
+    top: 60%;
+    right: 20%;
+    width: 200px;
+    height: 200px;
+    animation-delay: 5s;
+}
+
+.morphing-shape:nth-child(3) {
+    bottom: 20%;
+    left: 50%;
+    width: 150px;
+    height: 150px;
+    animation-delay: 10s;
+}
+
+@keyframes morph {
+    0%, 100% {
+        border-radius: 50%;
+        transform: rotate(0deg) scale(1);
+    }
+    25% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        transform: rotate(90deg) scale(1.1);
+    }
+    50% {
+        border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
+        transform: rotate(180deg) scale(0.9);
+    }
+    75% {
+        border-radius: 40% 60% 60% 40% / 70% 30% 60% 40%;
+        transform: rotate(270deg) scale(1.2);
+    }
+}
+
+/* Glitch Text Effect */
+.glitch-effect {
+    position: relative;
+    display: inline-block;
+}
+
+.glitch-effect::before,
+.glitch-effect::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.glitch-effect::before {
+    animation: glitch-anim-1 0.3s infinite;
+    color: #ff0000;
+    z-index: -1;
+}
+
+.glitch-effect::after {
+    animation: glitch-anim-2 0.3s infinite;
+    color: #00ff00;
+    z-index: -2;
+}
+
+@keyframes glitch-anim-1 {
+    0% {
+        clip: rect(42px, 9999px, 44px, 0);
+        transform: skew(0.5deg);
+    }
+    5% {
+        clip: rect(12px, 9999px, 59px, 0);
+        transform: skew(0.4deg);
+    }
+    10% {
+        clip: rect(48px, 9999px, 29px, 0);
+        transform: skew(0.1deg);
+    }
+    15% {
+        clip: rect(42px, 9999px, 73px, 0);
+        transform: skew(0.1deg);
+    }
+    20% {
+        clip: rect(63px, 9999px, 27px, 0);
+        transform: skew(0.7deg);
+    }
+    25% {
+        clip: rect(34px, 9999px, 55px, 0);
+        transform: skew(0.4deg);
+    }
+    30% {
+        clip: rect(86px, 9999px, 73px, 0);
+        transform: skew(0.5deg);
+    }
+    35% {
+        clip: rect(20px, 9999px, 20px, 0);
+        transform: skew(1deg);
+    }
+    40% {
+        clip: rect(26px, 9999px, 60px, 0);
+        transform: skew(0.35deg);
+    }
+    45% {
+        clip: rect(25px, 9999px, 66px, 0);
+        transform: skew(0.3deg);
+    }
+    50% {
+        clip: rect(57px, 9999px, 98px, 0);
+        transform: skew(0.5deg);
+    }
+    55% {
+        clip: rect(5px, 9999px, 46px, 0);
+        transform: skew(0.05deg);
+    }
+    60% {
+        clip: rect(82px, 9999px, 31px, 0);
+        transform: skew(0.35deg);
+    }
+    65% {
+        clip: rect(54px, 9999px, 27px, 0);
+        transform: skew(0.8deg);
+    }
+    70% {
+        clip: rect(28px, 9999px, 99px, 0);
+        transform: skew(0.4deg);
+    }
+    75% {
+        clip: rect(45px, 9999px, 69px, 0);
+        transform: skew(0.05deg);
+    }
+    80% {
+        clip: rect(23px, 9999px, 85px, 0);
+        transform: skew(0.4deg);
+    }
+    85% {
+        clip: rect(54px, 9999px, 84px, 0);
+        transform: skew(0.15deg);
+    }
+    90% {
+        clip: rect(45px, 9999px, 41px, 0);
+        transform: skew(0.35deg);
+    }
+    95% {
+        clip: rect(23px, 9999px, 65px, 0);
+        transform: skew(0.25deg);
+    }
+    100% {
+        clip: rect(67px, 9999px, 10px, 0);
+        transform: skew(0.8deg);
+    }
+}
+
+@keyframes glitch-anim-2 {
+    0% {
+        clip: rect(65px, 9999px, 119px, 0);
+        transform: skew(0.8deg);
+    }
+    5% {
+        clip: rect(52px, 9999px, 74px, 0);
+        transform: skew(0.7deg);
+    }
+    10% {
+        clip: rect(79px, 9999px, 85px, 0);
+        transform: skew(0.4deg);
+    }
+    15% {
+        clip: rect(75px, 9999px, 5px, 0);
+        transform: skew(0.4deg);
+    }
+    20% {
+        clip: rect(67px, 9999px, 61px, 0);
+        transform: skew(0.5deg);
+    }
+    25% {
+        clip: rect(14px, 9999px, 79px, 0);
+        transform: skew(0.1deg);
+    }
+    30% {
+        clip: rect(1px, 9999px, 66px, 0);
+        transform: skew(0.4deg);
+    }
+    35% {
+        clip: rect(86px, 9999px, 73px, 0);
+        transform: skew(0.5deg);
+    }
+    40% {
+        clip: rect(68px, 9999px, 39px, 0);
+        transform: skew(0.1deg);
+    }
+    45% {
+        clip: rect(95px, 9999px, 127px, 0);
+        transform: skew(0.6deg);
+    }
+    50% {
+        clip: rect(8px, 9999px, 99px, 0);
+        transform: skew(0.5deg);
+    }
+    55% {
+        clip: rect(87px, 9999px, 82px, 0);
+        transform: skew(0.3deg);
+    }
+    60% {
+        clip: rect(52px, 9999px, 58px, 0);
+        transform: skew(0.5deg);
+    }
+    65% {
+        clip: rect(38px, 9999px, 15px, 0);
+        transform: skew(0.2deg);
+    }
+    70% {
+        clip: rect(69px, 9999px, 66px, 0);
+        transform: skew(0.4deg);
+    }
+    75% {
+        clip: rect(98px, 9999px, 16px, 0);
+        transform: skew(0.15deg);
+    }
+    80% {
+        clip: rect(17px, 9999px, 99px, 0);
+        transform: skew(0.3deg);
+    }
+    85% {
+        clip: rect(97px, 9999px, 49px, 0);
+        transform: skew(0.4deg);
+    }
+    90% {
+        clip: rect(47px, 9999px, 96px, 0);
+        transform: skew(0.25deg);
+    }
+    95% {
+        clip: rect(83px, 9999px, 54px, 0);
+        transform: skew(0.4deg);
+    }
+    100% {
+        clip: rect(36px, 9999px, 31px, 0);
+        transform: skew(0.35deg);
+    }
+}
+
+/* Liquid Button Effect */
+.liquid-btn {
+    position: relative;
+    padding: 15px 30px;
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.liquid-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.liquid-btn:hover::before {
+    left: 100%;
+}
+
+.liquid-btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.liquid-btn:hover::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* Typewriter Effect Enhanced */
+.typewriter-enhanced {
+    overflow: hidden;
+    white-space: nowrap;
+    margin: 0 auto;
+    animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+    border-left: 3px solid #3498db;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #3498db; }
+}
+
+/* Magnetic Button Effect */
+.magnetic-btn {
+    position: relative;
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    cursor: pointer;
+}
+
+.magnetic-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Glass Morphism Effect */
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Neon Glow Effect */
+.neon-glow {
+    text-shadow: 
+        0 0 5px #3498db,
+        0 0 10px #3498db,
+        0 0 15px #3498db,
+        0 0 20px #3498db;
+    animation: neon-flicker 2s infinite alternate;
+}
+
+@keyframes neon-flicker {
+    0%, 100% {
+        text-shadow: 
+            0 0 5px #3498db,
+            0 0 10px #3498db,
+            0 0 15px #3498db,
+            0 0 20px #3498db;
+    }
+    50% {
+        text-shadow: 
+            0 0 2px #3498db,
+            0 0 5px #3498db,
+            0 0 8px #3498db,
+            0 0 12px #3498db;
+    }
+}
+
+/* Floating Elements */
+.floating-element {
+    animation: float-gentle 6s ease-in-out infinite;
+}
+
+.floating-element:nth-child(odd) {
+    animation-delay: 2s;
+    animation-direction: reverse;
+}
+
+@keyframes float-gentle {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(5deg);
+    }
+}
+
+/* Progressive Image Loading */
+.progressive-img {
+    filter: blur(20px);
+    transition: filter 0.3s ease;
+}
+
+.progressive-img.loaded {
+    filter: blur(0);
+}
+
+/* Scroll-triggered animations */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hover tilt effect for cards */
+.tilt-card {
+    transition: transform 0.3s ease;
+    transform-style: preserve-3d;
+}
+
+.tilt-card:hover {
+    transform: perspective(1000px) rotateX(5deg) rotateY(5deg) translateZ(20px);
+}
+
+/* Loading screen animation */
+.loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, #2c3e50, #3498db);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease;
+}
+
+.loading-animation {
+    width: 80px;
+    height: 80px;
+    border: 8px solid rgba(255,255,255,0.1);
+    border-top: 8px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Mobile optimizations for wow effects */
+@media (max-width: 768px) {
+    .card-3d:hover .card-3d-inner {
+        transform: rotateY(2deg) rotateX(2deg) translateZ(10px);
+    }
+    
+    .morphing-shape {
+        animation-duration: 20s;
+    }
+    
+    .particle {
+        animation-duration: 25s;
+    }
+    
+    .neon-glow {
+        animation: none;
+        text-shadow: 0 0 10px #3498db;
+    }
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .card-3d:hover .card-3d-inner,
+    .floating-element,
+    .particle,
+    .morphing-shape,
+    .glitch-effect::before,
+    .glitch-effect::after,
+    .neon-glow {
+        animation: none !important;
+        transform: none !important;
+    }
+}

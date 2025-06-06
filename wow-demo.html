@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הדגמת אפקטים מתקדמים - Daniel Cut & Drill</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="mobile-optimizations.css">
+    <link rel="stylesheet" href="wow-effects.css">
+    <link rel="stylesheet" href="gallery-advanced.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .demo-section {
+            padding: 100px 0;
+            text-align: center;
+        }
+        .demo-section:nth-child(even) {
+            background: #f8f9fa;
+        }
+        .demo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        .demo-item {
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .effect-showcase {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        .floating-demo {
+            background: linear-gradient(45deg, #3498db, #2980b9);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .glass-demo {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+        }
+        .neon-demo {
+            background: #2c3e50;
+            color: #3498db;
+        }
+        .glitch-demo {
+            background: linear-gradient(45deg, #9b59b6, #8e44ad);
+            color: white;
+        }
+        .particle-demo {
+            background: linear-gradient(45deg, #1abc9c, #16a085);
+            position: relative;
+        }
+        .morphing-demo {
+            background: linear-gradient(45deg, #f39c12, #e67e22);
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #3498db, #e74c3c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .demo-title {
+            font-size: 2rem;
+            margin: 40px 0 20px 0;
+            color: #2c3e50;
+        }
+        .back-link {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            padding: 15px 25px;
+            background: linear-gradient(45deg, #3498db, #2980b9);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        .back-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-link">
+        <i class="fas fa-arrow-left"></i> חזרה לאתר
+    </a>
+
+    <div class="demo-section">
+        <h1 class="glitch-effect neon-glow" data-text="אפקטים מדהימים">אפקטים מדהימים</h1>
+        <p style="font-size: 1.2rem; color: #7f8c8d;">הדגמה של כל האפקטים המתקדמים באתר</p>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">אפקטי 3D ואנימציות</h2>
+        <div class="demo-grid">
+            <div class="demo-item card-3d">
+                <div class="card-3d-inner">
+                    <div style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; background: linear-gradient(45deg, #3498db, #2980b9); color: white; display: flex; align-items: center; justify-content: center; border-radius: 15px;">
+                        <div>
+                            <h3>כרטיס 3D</h3>
+                            <p>העבר עם העכבר</p>
+                        </div>
+                    </div>
+                    <div style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; background: linear-gradient(45deg, #e74c3c, #c0392b); color: white; transform: rotateY(180deg); display: flex; align-items: center; justify-content: center; border-radius: 15px;">
+                        <div>
+                            <h3>הצד השני!</h3>
+                            <p>מגניב, לא?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="demo-item">
+                <h3>אלמנטים צפים</h3>
+                <div class="effect-showcase floating-demo floating-element">
+                    אני צף באוויר!
+                </div>
+            </div>
+
+            <div class="demo-item">
+                <h3>אפקט זכוכית</h3>
+                <div class="effect-showcase glass-demo glass-card">
+                    Glass Morphism
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">אפקטי טקסט מתקדמים</h2>
+        <div class="demo-grid">
+            <div class="demo-item">
+                <h3>טקסט זוהר</h3>
+                <div class="effect-showcase neon-demo">
+                    <span class="neon-glow" style="font-size: 2rem;">Daniel Cut & Drill</span>
+                </div>
+            </div>
+
+            <div class="demo-item">
+                <h3>אפקט Glitch</h3>
+                <div class="effect-showcase glitch-demo">
+                    <span class="glitch-effect" data-text="GLITCH EFFECT" style="font-size: 2rem;">GLITCH EFFECT</span>
+                </div>
+            </div>
+
+            <div class="demo-item">
+                <h3>אפקט כתיבה</h3>
+                <div class="effect-showcase">
+                    <span class="typewriter-enhanced" style="font-size: 1.5rem; color: #3498db;">טקסט שנכתב בזמן אמת...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">כפתורים אינטראקטיביים</h2>
+        <div class="demo-grid">
+            <div class="demo-item">
+                <h3>כפתור נוזלי</h3>
+                <button class="liquid-btn" style="margin: 20px;">
+                    <i class="fas fa-rocket"></i> לחץ עליי!
+                </button>
+            </div>
+
+            <div class="demo-item">
+                <h3>כפתור מגנטי</h3>
+                <button class="magnetic-btn btn btn-primary" style="margin: 20px;">
+                    <i class="fas fa-magnet"></i> גישה מגנטית
+                </button>
+            </div>
+
+            <div class="demo-item">
+                <h3>כפתור זכוכית</h3>
+                <button class="glass-card liquid-btn" style="margin: 20px; border: none; background: rgba(255,255,255,0.2);">
+                    <i class="fas fa-gem"></i> זכוכית מתקדמת
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">אפקטי רקע מתקדמים</h2>
+        <div class="demo-grid">
+            <div class="demo-item">
+                <h3>חלקיקים עפים</h3>
+                <div class="effect-showcase particle-demo">
+                    <div class="hero-particles" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></div>
+                    <span style="position: relative; z-index: 10; color: white; font-weight: bold;">חלקיקים מתרקדים</span>
+                </div>
+            </div>
+
+            <div class="demo-item">
+                <h3>צורות משתנות</h3>
+                <div class="effect-showcase morphing-demo">
+                    <div class="morphing-bg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                        <div class="morphing-shape" style="top: 30%; left: 30%; width: 80px; height: 80px;"></div>
+                        <div class="morphing-shape" style="top: 60%; right: 30%; width: 60px; height: 60px; animation-delay: 2s;"></div>
+                    </div>
+                    <span style="position: relative; z-index: 10; color: white; font-weight: bold;">צורות דינמיות</span>
+                </div>
+            </div>
+
+            <div class="demo-item">
+                <h3>גלריה מתקדמת</h3>
+                <div style="text-align: center;">
+                    <p>גלריה עם אפקטים מדהימים</p>
+                    <a href="#advanced-gallery-demo" class="btn btn-primary liquid-btn">צפה בגלריה</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Advanced Gallery Demo -->
+    <div id="advanced-gallery-demo" class="demo-section">
+        <h2 class="demo-title">גלריה מתקדמת - הדגמה</h2>
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">הכל</button>
+            <button class="filter-btn" data-filter="featured">מובחרים</button>
+            <button class="filter-btn" data-filter="ceramic">קרמיקה</button>
+            <button class="filter-btn" data-filter="marble">שיש</button>
+        </div>
+        
+        <div class="gallery-grid-advanced">
+            <div class="gallery-item-advanced card-3d" data-category="ceramic" data-featured="true">
+                <div class="card-3d-inner">
+                    <div class="gallery-item-front">
+                        <div class="gallery-image-container">
+                            <div class="gallery-placeholder before-image">
+                                <i class="fas fa-image"></i>
+                                <p>לפני הקידוח</p>
+                            </div>
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>קידוח במטבח</h4>
+                                    <p>אריח קרמיקה מעוצב</p>
+                                    <div class="gallery-actions">
+                                        <button class="btn-view-before">לפני</button>
+                                        <button class="btn-view-after">אחרי</button>
+                                        <button class="btn-compare">השוואה</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item-back">
+                        <div class="gallery-image-container">
+                            <div class="gallery-placeholder after-image">
+                                <i class="fas fa-check-circle"></i>
+                                <p>אחרי הקידוח</p>
+                            </div>
+                            <div class="gallery-info">
+                                <h4>קידוח במטבח</h4>
+                                <p>תוצאה מושלמת ללא סימנים</p>
+                                <span class="category-tag">קרמיקה</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item-advanced card-3d" data-category="marble" data-featured="false">
+                <div class="card-3d-inner">
+                    <div class="gallery-item-front">
+                        <div class="gallery-image-container">
+                            <div class="gallery-placeholder before-image">
+                                <i class="fas fa-image"></i>
+                                <p>עבודה בשיש</p>
+                            </div>
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>קידוח בשיש</h4>
+                                    <p>עבודה מקצועית ומדויקת</p>
+                                    <div class="gallery-actions">
+                                        <button class="btn-view-before">לפני</button>
+                                        <button class="btn-view-after">אחרי</button>
+                                        <button class="btn-compare">השוואה</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item-back">
+                        <div class="gallery-image-container">
+                            <div class="gallery-placeholder after-image">
+                                <i class="fas fa-check-circle"></i>
+                                <p>תוצאה מושלמת</p>
+                            </div>
+                            <div class="gallery-info">
+                                <h4>קידוח בשיש</h4>
+                                <p>דיוק מקסימלי במשטח עדין</p>
+                                <span class="category-tag">שיש</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item-advanced card-3d" data-category="ceramic" data-featured="true">
+                <div class="card-3d-inner">
+                    <div class="gallery-item-front">
+                        <div class="gallery-image-container">
+                            <div class="gallery-placeholder before-image">
+                                <i class="fas fa-image"></i>
+                                <p>פרויקט מיוחד</p>
+                            </div>
+                            <div class="gallery-overlay">
+                                <div class="overlay-content">
+                                    <h4>מכסה ביקורת</h4>
+                                    <p>התאמה אישית מושלמת</p>
+                                    <div class="gallery-actions">
+                                        <button class="btn-view-before">לפני</button>
+                                        <button class="btn-view-after">אחרי</button>
+                                        <button class="btn-compare">השוואה</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gallery-item-back">
+                        <div class="gallery-image-container">
+                            <div class="gallery-placeholder after-image">
+                                <i class="fas fa-check-circle"></i>
+                                <p>התאמה מושלמת</p>
+                            </div>
+                            <div class="gallery-info">
+                                <h4>מכסה ביקורת</h4>
+                                <p>מותאם בצורה מושלמת לרצפה</p>
+                                <span class="category-tag">קרמיקה</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo-section">
+        <h2 class="demo-title">אמ, איך זה נראה?</h2>
+        <p style="font-size: 1.2rem; color: #7f8c8d; margin-bottom: 30px;">
+            האתר עכשיו כולל אפקטים מדהימים שיוצרים חוויית משתמש בלתי נשכחת!
+        </p>
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="index.html" class="btn btn-primary liquid-btn magnetic-btn">
+                <i class="fas fa-home"></i> חזרה לאתר הראשי
+            </a>
+            <a href="services-detailed.html" class="btn btn-secondary liquid-btn magnetic-btn">
+                <i class="fas fa-tools"></i> שירותים מפורטים
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="advanced-features.js"></script>
+    <script src="wow-interactions.js"></script>
+    <script src="gallery-advanced.js"></script>
+    
+    <script>
+        // Additional particles for demo
+        document.addEventListener('DOMContentLoaded', function() {
+            const particleContainers = document.querySelectorAll('.hero-particles');
+            particleContainers.forEach(container => {
+                for (let i = 0; i < 20; i++) {
+                    const particle = document.createElement('div');
+                    particle.className = 'particle';
+                    particle.style.left = Math.random() * 100 + '%';
+                    particle.style.animationDelay = Math.random() * 10 + 's';
+                    particle.style.animationDuration = (Math.random() * 5 + 10) + 's';
+                    container.appendChild(particle);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

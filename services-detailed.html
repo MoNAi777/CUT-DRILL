@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שירותים מפורטים - Daniel Cut & Drill</title>
+    <meta name="description" content="מידע מפורט על שירותי קידוח בקרמיקה, פורצלן ושיש. תיקונים, מכסי ביקורת, רובה והדבקה מקצועית.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .service-detail {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .service-detail:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .service-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+        
+        .service-text h3 {
+            font-size: 2.2rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-text p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #555;
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+        
+        .service-features li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding: 0.5rem;
+        }
+        
+        .service-features li i {
+            color: #3498db;
+            font-size: 1.2rem;
+        }
+        
+        .process-steps {
+            margin-top: 2rem;
+        }
+        
+        .process-steps h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            border-radius: 10px;
+            background: rgba(52, 152, 219, 0.05);
+        }
+        
+        .step-number {
+            background: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .step-content h5 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        
+        .hero-minimal {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .hero-minimal h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .breadcrumb {
+            margin-bottom: 2rem;
+        }
+        
+        .breadcrumb a {
+            color: #ecf0f1;
+            text-decoration: none;
+        }
+        
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .service-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .hero-minimal h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="brand-logo">
+                    <h2>Daniel</h2>
+                    <span class="brand-subtitle">Cut & Drill</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">בית</a></li>
+                <li><a href="index.html#about" class="nav-link">אודות</a></li>
+                <li><a href="index.html#services" class="nav-link">שירותים</a></li>
+                <li><a href="index.html#gallery" class="nav-link">גלריה</a></li>
+                <li><a href="index.html#contact" class="nav-link">צור קשר</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-minimal">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">בית</a> / שירותים מפורטים
+            </div>
+            <h1>השירותים שלנו בפירוט</h1>
+            <p>מידע מלא על כל סוגי העבודות שאנו מבצעים</p>
+        </div>
+    </section>
+
+    <!-- Service 1: Drilling -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h3>קידוח מדויק בקרמיקה ושיש</h3>
+                    <p>אנו מתמחים בקידוח מדויק בכל סוגי האריחים - קרמיקה, פורצלן, שיש וגרניט. העבודה מתבצעת בציוד מתקדם שמבטיח תוצאה נקייה ומדויקת ללא סדיקים או נזקים לאריח.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> קידוח בקטרים שונים (6מ"מ עד 150מ"מ)</li>
+                        <li><i class="fas fa-check"></i> עבודה עם מקדחי יהלום מקצועיים</li>
+                        <li><i class="fas fa-check"></i> מערכת קירור מובנית למניעת פיצוח</li>
+                        <li><i class="fas fa-check"></i> דיוק מילימטרי בכל קידוח</li>
+                        <li><i class="fas fa-check"></i> ניקיון מלא של אזור העבודה</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <div class="hero-placeholder">
+                        <i class="fas fa-crosshairs"></i>
+                        <p>קידוח מדויק</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-steps">
+                <h4>תהליך הקידוח:</h4>
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h5>מדידה וסימון</h5>
+                        <p>מדידה מדויקת של המקום הרצוי לקידוח וסימון בדיוק מילימטרי</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h5>הכנת הציוד</h5>
+                        <p>הכנת מקדח יהלום מתאים לסוג האריח והקוטר הנדרש</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h5>קידוח בקירור</h5>
+                        <p>ביצוע הקידוח עם מערכת קירור מים למניעת חימום יתר וסדיקים</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h5>ליטוש וניקיון</h5>
+                        <p>ליטוש קצוות החור וניקיון יסודי של האזור</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 2: Custom Tile Making -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-image">
+                    <div class="hero-placeholder">
+                        <i class="fas fa-th-large"></i>
+                        <p>אריח מותאם אישית</p>
+                    </div>
+                </div>
+                <div class="service-text">
+                    <h3>יצור אריח תואם עם חור מדויק</h3>
+                    <p>כאשר יש צורך במכסה ביקורת או פתח טכני, אנו יוצרים אריח חדש התואם בצורה מושלמת לרצפה הקיימת, כולל חור מדויק במקום הנדרש.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> התאמה מושלמת לצבע ולמרקם הקיים</li>
+                        <li><i class="fas fa-check"></i> יצור במפעל עם ציוד מתקדם</li>
+                        <li><i class="fas fa-check"></i> אריח איכותי ועמיד לאורך זמן</li>
+                        <li><i class="fas fa-check"></i> חור מדויק לפי מידות הלקוח</li>
+                        <li><i class="fas fa-check"></i> שירות מהיר - 24-48 שעות</li>
+                    </ul>
+                    
+                    <div class="process-steps">
+                        <h4>תהליך היצור:</h4>
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h5>לקיחת דוגמא</h5>
+                                <p>לקיחת אריח דוגמא או צילום מפורט לזיהוי מדויק</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h5>ייצור במפעל</h5>
+                                <p>ייצור האריח במפעל עם חור מדויק במידות הנדרשות</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h5>התקנה מקצועית</h5>
+                                <p>התקנת האריח החדש עם התאמה מושלמת לרצפה</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 3: Grouting and Adhesion -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h3>רובה והדבקה מקצועית</h3>
+                    <p>שירות רובה והדבקה ברמה מקצועית עם חומרים איכותיים והתאמה מושלמת לצבע הרצפה הקיימת. מתאים לתיקונים ולהשלמות לאחר עבודות אינסטלציה.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> חומרי רובה איכותיים ועמידים</li>
+                        <li><i class="fas fa-check"></i> התאמה מדויקת לצבע הקיים</li>
+                        <li><i class="fas fa-check"></i> עמידות בפני מים ולחות</li>
+                        <li><i class="fas fa-check"></i> ביצוע נקי ומקצועי</li>
+                        <li><i class="fas fa-check"></i> אחריות על איכות העבודה</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <div class="hero-placeholder">
+                        <i class="fas fa-paint-brush"></i>
+                        <p>רובה מקצועית</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 4: Repairs -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-image">
+                    <div class="hero-placeholder">
+                        <i class="fas fa-tools"></i>
+                        <p>תיקונים מקצועיים</p>
+                    </div>
+                </div>
+                <div class="service-text">
+                    <h3>תיקוני צבע, שברים וסתימות</h3>
+                    <p>תיקונים מקצועיים לכל סוגי הנזקים ברצפות קרמיקה ושיש. מטפלים בשברים, סדיקים, כתמים וכל בעיה אחרת המשפיעה על מראה הרצפה.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> תיקון שברים וסדיקים</li>
+                        <li><i class="fas fa-check"></i> הסרת כתמים עמוקים</li>
+                        <li><i class="fas fa-check"></i> מילוי חורים וחריצים</li>
+                        <li><i class="fas fa-check"></i> התאמת צבע מושלמת</li>
+                        <li><i class="fas fa-check"></i> החזרת הרצפה למצב כמו חדש</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 5: Inspection Covers -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-content">
+                <div class="service-text">
+                    <h3>מכסי ביקורת מותאמים אישית</h3>
+                    <p>יצור והתקנה של מכסי ביקורת המשתלבים בצורה מושלמת ברצפה. כולל הכנת תושבת נירוסטה, ניקיון צינורות וכל העבודות הנלוות.</p>
+                    
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> תושבת נירוסטה לפי מידה</li>
+                        <li><i class="fas fa-check"></i> מכסה צף מאריח תואם</li>
+                        <li><i class="fas fa-check"></i> ניקיון צינורי ביוב</li>
+                        <li><i class="fas fa-check"></i> מריחת חומרי איטום</li>
+                        <li><i class="fas fa-check"></i> התקנה מקצועית ומדויקת</li>
+                    </ul>
+                    
+                    <div class="process-steps">
+                        <h4>תהליך מלא של מכסה ביקורת:</h4>
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h5>קידוח הרצפה</h5>
+                                <p>קידוח מדויק ברצפה בבית הלקוח במקום הרצוי</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h5>הכנת תבנית ותושבת</h5>
+                                <p>בניית תושבת נירוסטה מותאמת אישית לפי המידות</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h5>ניקיון צינורים</h5>
+                                <p>ניקיון יסודי של צינור הביוב ותושבת ניקל</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h5>יצור מכסה תואם</h5>
+                                <p>ייצור מכסה ביקורת מאריח תואם במפעל</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h5>התקנה והגשה</h5>
+                                <p>כיוונון והתקנה מדויקת של המכסה, ניקיון והגשה</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-image">
+                    <div class="hero-placeholder">
+                        <i class="fas fa-shield-alt"></i>
+                        <p>מכסה ביקורת מותאם</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="contact" style="padding: 60px 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2>מעוניין בקבלת הצעת מחיר?</h2>
+                <p>צור קשר עוד היום לייעוץ מקצועי וחינמי</p>
+            </div>
+            <div style="text-align: center;">
+                <a href="index.html#contact" class="btn btn-primary" style="margin-left: 1rem;">טופס יצירת קשר</a>
+                <a href="https://wa.me/972501234567" class="btn btn-secondary">
+                    <i class="fab fa-whatsapp"></i>
+                    וואטסאפ מהיר
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Daniel Cut & Drill</h3>
+                    <p>קידוח מדויק שלא משאיר סימנים</p>
+                </div>
+                <div class="footer-links">
+                    <h4>קישורים מהירים</h4>
+                    <ul>
+                        <li><a href="index.html">בית</a></li>
+                        <li><a href="index.html#about">אודות</a></li>
+                        <li><a href="index.html#services">שירותים</a></li>
+                        <li><a href="index.html#contact">צור קשר</a></li>
+                        <li><a href="services-detailed.html">שירותים מפורטים</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>צור קשר</h4>
+                    <p>טלפון: 050-123-4567</p>
+                    <p>אימייל: info@cutanddrill.co.il</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Daniel Cut & Drill. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
