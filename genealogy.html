@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שושלת הדורות - ציר זמן אינטרקטיבי</title>
+    <link rel="stylesheet" href="genealogy.css">
+</head>
+<body>
+    <header>
+        <h1>שושלת הדורות בתנ"ך</h1>
+        <p>ציר זמן אינטרקטיבי של הדמויות המרכזיות</p>
+    </header>
+    <main>
+        <div id="timeline-container">
+            <svg id="timeline-svg"></svg>
+        </div>
+        <div id="details-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="modal-title"></h2>
+                <p id="modal-info"></p>
+            </div>
+        </div>
+    </main>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="genealogy.js"></script>
+</body>
+</html>
